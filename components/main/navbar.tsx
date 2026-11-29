@@ -3,6 +3,7 @@ import { useState } from "react";
 import Link from "next/link";
 
 import { LINKS, NAV_LINKS, SOCIALS } from "@/constants";
+import { ThemeSwitcher } from "@/components/main/theme-switcher";
 
 export const Navbar = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -60,6 +61,9 @@ export const Navbar = () => {
               </a>
             ))}
           </div>
+
+          {/* Accent color switcher (all sizes) */}
+          <ThemeSwitcher />
 
           {/* Hamburger Menu (Mobile) */}
           <button

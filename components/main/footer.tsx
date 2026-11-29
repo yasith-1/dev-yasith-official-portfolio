@@ -21,10 +21,13 @@ export const Footer = () => {
       timeZone: "Asia/Colombo",
     });
 
-  const [currentTime, setCurrentTime] = useState(getLocalTime);
+  // Start empty so the server and first client render match (the live clock
+  // would otherwise differ between them and cause a hydration error).
+  const [currentTime, setCurrentTime] = useState("");
 
   // Update time — only HH:MM shown, so per-minute updates are sufficient
   useEffect(() => {
+    setCurrentTime(getLocalTime());
     const timer = setInterval(() => {
       setCurrentTime(getLocalTime());
     }, 60_000);
@@ -52,7 +55,7 @@ export const Footer = () => {
   };
 
   return (
-    <footer className="w-full relative z-[30] overflow-hidden pt-32 pb-10 bg-[#030014]">
+    <footer className="w-full relative z-[30] overflow-hidden pt-16 pb-8 bg-[#030014]">
       {/* Top Border Gradient */}
       <div className="absolute top-0 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-purple-500/50 to-transparent" />
 
@@ -162,10 +165,10 @@ export const Footer = () => {
         </div>
 
         {/* Divider */}
-        <div className="w-full h-[1px] bg-gradient-to-r from-transparent via-white/10 to-transparent my-16" />
+        <div className="w-full h-[1px] bg-gradient-to-r from-transparent via-white/10 to-transparent my-10" />
 
         {/* Tech Stack Bar */}
-        <div className="flex flex-wrap items-center justify-center lg:justify-start gap-x-8 gap-y-4 mb-16 opacity-40 hover:opacity-100 transition-opacity duration-500">
+        <div className="flex flex-wrap items-center justify-center lg:justify-start gap-x-8 gap-y-4 mb-10 opacity-40 hover:opacity-100 transition-opacity duration-500">
           <span className="text-[10px] uppercase tracking-[0.3em] font-bold text-gray-500">Tech Stack</span>
           {["React", "Next.js 14", "TypeScript", "Tailwind CSS", "Spring Boot", "Docker", "AWS"].map((tech) => (
             <span key={tech} className="text-xs text-white font-medium">{tech}</span>
@@ -211,9 +214,9 @@ export const Footer = () => {
             animate={{ opacity: 1, scale: 1 }}
             exit={{ opacity: 0, scale: 0.8 }}
             onClick={scrollToTop}
-            className="fixed bottom-8 right-8 z-[100] p-4 rounded-2xl bg-[#030014] border border-white/30 text-white shadow-2xl hover:border-purple-500/50 hover:shadow-purple-500/20 transition-all backdrop-blur-xl group"
+            className="fixed bottom-8 right-8 z-[100] p-2.5 rounded-xl bg-[#030014] border border-white/30 text-white shadow-2xl hover:border-purple-500/50 hover:shadow-purple-500/20 transition-all backdrop-blur-xl group"
           >
-            <ChevronUpIcon className="h-6 w-6 group-hover:-translate-y-1 transition-transform" />
+            <ChevronUpIcon className="h-4 w-4 group-hover:-translate-y-1 transition-transform" />
           </motion.button>
         )}
       </AnimatePresence>

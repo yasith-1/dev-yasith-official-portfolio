@@ -614,6 +614,12 @@ export const LINKS = {
 
 export const TESTIMONIALS = [
   {
+    name: "Kasun Hapangama",
+    role: "Software Engineer | OCA | Java Spring Boot & C# .NET Enterprise Backend Development",
+    text: "Yashith helped us develop software products in Java, Spring Boot, and Vaadin. He is a great person and a good team player who maintained consistency in his work. He has the ability to work on complex problems and achieve great results. I wish him good luck in the future.",
+    image: "/testimonials/kasun.png",
+  },
+  {
     name: "Sharada Marasinghe",
     role: "Software Engineer | Lead Developer | Assistant Lecturer",
     text: "Yashith Prabhashwara worked under my guidance, and during that time he demonstrated strong technical capability and a proactive attitude toward software development. He has solid experience with technologies such as the MERN stack, Java with Spring Boot, MySQL, MongoDB, Docker, and AWS. Yashith is highly motivated, detail-oriented, and capable of transforming ideas into practical, production-ready solutions. He works well both independently and as part of a team, and his willingness to continuously learn new technologies makes him a valuable asset to any development team. I wish him continued success in his software engineering career.",

@@ -19,6 +19,7 @@ const AIAssistant = dynamic(
   () => import("@/components/main/ai-assistant").then((mod) => mod.AIAssistant)
 );
 
+
 const inter = Inter({ subsets: ["latin"] });
 
 export const viewport: Viewport = {
