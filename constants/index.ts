@@ -152,12 +152,6 @@ export const FULLSTACK_SKILL = [
     height: 70,
   },
   {
-    skill_name: "Figma",
-    image: "figma.png",
-    width: 50,
-    height: 50,
-  },
-  {
     skill_name: "AWS",
     image: "aws.svg",
     width: 80,
@@ -252,6 +246,12 @@ export const TOOLS = [
     image: "jira.svg",
     width: 80,
     height: 80,
+  },
+  {
+    skill_name: "Figma",
+    image: "figma.png",
+    width: 50,
+    height: 50,
   },
 ] as const;
 
@@ -418,14 +418,14 @@ export const JOURNEY = [
     location: "KreedX Development Club",
     description: "Collaborated with a dynamic team at KreedX to deliver full-stack software solutions for multiple client-based projects. Took responsibility for both frontend and backend development using PHP and MySQL. Applied strong OOP principles.",
     icon: null,
-    date: "June 2024 - Present",
+    date: "June 2024 - August 2025",
   },
   {
     title: "iCET ICD Developer Programme",
     location: "Institute of Computer Engineering Technology (iCET)",
     description: "Currently enrolled, developing expertise in enterprise and standalone application development with Java and Spring Boot. Building strong foundations in OOP, design patterns, and modern software architectures.",
     icon: null,
-    date: "Nov 2024 - Present",
+    date: "Nov 2024 - December 2025",
   },
   {
     title: "Workshop: Git | GitHub",
